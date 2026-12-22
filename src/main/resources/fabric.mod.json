@@ -1,0 +1,25 @@
+{
+  "schemaVersion": 1,
+  "id": "habilidadesrpg",
+  "version": "${version}",
+  "name": "Habilidades RPG",
+  "description": "Progresi\u00f3n RPG equilibrada para Minecraft 1.16.5.",
+  "environment": "*",
+  "entrypoints": {
+    "main": [
+      "com.habilidades.mc.RpgMod"
+    ],
+    "client": [
+      "com.habilidades.client.RpgClient"
+    ]
+  },
+  "depends": {
+    "fabricloader": ">=0.11.0",
+    "fabric": "*",
+    "minecraft": "1.16.5",
+    "java": ">=8"
+  },
+  "mixins": [
+    "habilidadesrpg.mixins.json"
+  ]
+}

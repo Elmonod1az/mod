@@ -1,0 +1,7 @@
+{
+  "required": true,
+  "package": "com.habilidades.mixin",
+  "compatibilityLevel": "JAVA_8",
+  "mixins": ["PlayerEntityMixin", "DamageMixin", "BlockItemMixin"],
+  "injectors": { "defaultRequire": 1 }
+}
